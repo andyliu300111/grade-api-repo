@@ -1,6 +1,6 @@
 from flask import Flask, jsonify, request
 app = Flask(__name__)
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.1.0"
 def calculate_grade(score: int) -> str:
     if score >= 90:
         return "A+"
